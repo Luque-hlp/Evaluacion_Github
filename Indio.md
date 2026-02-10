@@ -25,5 +25,5 @@ La gastronomía de la India se distingue por el uso intenso de especias (curry, 
     Golden Milk (Leche Dorada): Bebida caliente a base de leche, cúrcuma, jengibre y pimienta negra, valorada por sus propiedades antiinflamatorias.
 
     Thandai: Bebida fría típica del norte de la India, elaborada con una mezcla de almendras, especias y a veces leche, consumida especialmente durante festivales.
-# Recomendaciones:
+# Recomendaciones :
     Comer en la India, especialmente en la calle, requiere extremas precauciones sanitarias para evitar infecciones gastrointestinales severas, diarrea, fiebre tifoidea o hepatitis A. Las principales advertencias incluyen evitar el agua del grifo, hielo, frutas/verduras crudas y comida callejera expuesta a altas temperaturas y falta de higiene. Se recomienda comer en lugares concurridos y cocinados al momento. 
