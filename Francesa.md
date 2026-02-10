@@ -1,6 +1,6 @@
 # Comida Exquisimua
 
-# Descripciones:
+# Descripcion:
     La comida francesa, reconocida como Patrimonio Cultural Inmaterial por la UNESCO, destaca por su refinamiento, técnicas innovadoras (confitado, braseado) y uso de productos de calidad como mantequilla, queso y vino
 
 # Menu Completo:
