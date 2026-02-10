@@ -24,4 +24,4 @@
 
     Crodino: Una opción popular de aperitivo sin alcohol.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRE805XoxcmAw-4b9gbkzSFVaiwW8qT6zFmQ&s]
 # Recomendaciones:
-    para disfrutar la comida italiana saludablemente, priorice porciones moderadas (75-100g de pasta), salsas a base de tomate en lugar de crema, y técnicas "al dente". Aumente la fibra optando por pasta integral, incorpore verduras y proteínas magras como pescado o pollo, y use aceite de oliva virgen extra. 
+    para disfrutar la comida italiana saludablemente, priorice porciones moderadas (75-100g de pasta), salsas a base de tomate en lugar de crema, y técnicas "al dente". Aumente la fibra optando por pasta integral, incorpore verduras y proteínas magras como pescado o pollo, y use aceite de oliva virgen extra.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfiQTP6SwrbdCVDokqwLxFHM_XxdZ-GbPFjw&s]
