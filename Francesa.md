@@ -26,5 +26,5 @@
 
     Chartreuse: Licor herbal elaborado por monjes con más de 130 hierbas.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0JcZcbYcmEPOwLzrbL2VSrXeRswGQ0aJgEw&s]
 
-# Recomendacion:
+# Recomendaciones:
     La comida francesa, aunque célebre por su calidad, conlleva advertencias notables, incluyendo un alto contenido en grasas saturadas, sal y azúcares, el uso frecuente de carnes crudas (steak tartar,) y productos lácteos enteros. Además, se debe tener precaución con alimentos procesados, los caracoles marinos y la presencia de platos precocinados en restaurantes no certificados como "fait maison". 
