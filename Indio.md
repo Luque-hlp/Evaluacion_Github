@@ -15,7 +15,7 @@ La gastronomía de la India se distingue por el uso intenso de especias (curry, 
     Pollo Tandoori: Pollo marinado y cocinado en horno de barro, []
 
 
-# Bebidas Francesas:      
+# Bebidas Francesas :      
     Lassi (Dulce o Salado): Es una de las bebidas más emblemáticas, elaborada con yogur, agua, especias y a veces frutas. El Lassi de Mango es muy popular, mientras que el lassi salado puede llevar comino y hierbabuena. Una variante famosa es el Patiala Lassi, rico en crema.
 
     Masala Chai: Té negro cocido con leche, azúcar y una mezcla de especias (masala) como cardamomo, jengibre, clavo y canela. Es un alimento básico diario.
