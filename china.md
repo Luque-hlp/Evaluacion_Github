@@ -21,7 +21,7 @@ La comida china es extremadamente diversa, destacando ocho grandes tradiciones r
     Chow Mein: Fideos salteados.
 
 
-# Bebidas Chinas:      
+# Bebidas Chinas :      
     Baijiu (白酒): Es la bebida espirituosa más vendida del mundo, con una graduación alcohólica del 35% al 60%. Es incoloro y se sirve en pequeñas copas durante banquetes. Marcas famosas incluyen Moutai y Wuliangye.
 
     Vino de Arroz Amarillo (Huangjiu): Una de las bebidas alcohólicas más antiguas del mundo, elaborada mediante la fermentación de arroz o cereales.
