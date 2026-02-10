@@ -1,4 +1,4 @@
-## Comida Sabrosonga
+# Comida Sabrosonga
 
 # Descripciones:
     La gastronomía mexicana es el conjunto de platillos y técnicas culinarias de México que forman parte de las tradiciones y vida común de sus habitantes, enriquecida por las aportaciones de las distintas 
