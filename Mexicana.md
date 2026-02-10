@@ -15,7 +15,7 @@
     Cochinita Pibil: Carne de cerdo marinada en achiote y naranja agria, envuelta en hojas de plátano y cocinada lentamente, típica de Yucatán.[https://lastaquerias.com/wp-content/uploads/2024/03/cochinita-pibil.jpg]
 
 
-# Bebida Mexicana:      
+# Bebidas Mexicana:      
     Tequila: El más famoso, destilado del agave azul.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtIU6Wnz1C6fglQkvreVTjY4nb6haR1TpMjDGHL3a-QmOmMGHbYit7bSDClHd7_5U4SvOcRb71JCTOkWabvQcvA4re4_UwCdEfgYywDc&s=10]
 
     Mezcal: Primo ahumado del tequila, reconocido por su sabor intenso.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWBeOd4g74wgz-tf34GGKIkpAQauqJIqdu5g&s]
