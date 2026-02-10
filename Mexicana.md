@@ -3,7 +3,7 @@
 # Descripciones:
     La gastronomía mexicana es el conjunto de platillos y técnicas culinarias de México que forman parte de las tradiciones y vida común de sus habitantes, enriquecida por las aportaciones de las distintas 
 
-# Menu Completos:
+# Menu Completo:
     Tacos al Pastor: Carne de cerdo marinada con achiote y especias, cocinada en un trompo, servida con piña, cebolla y cilantro.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4L5IIsP5_UaL-bhDgCWOhlm_ViCmm0ld6Cw&s]
 
     Pozole: Caldo prehispánico a base de granos de maíz cacahuazintle, con carne de cerdo o pollo, servido con lechuga, rábano y orégano.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_pKOBXMutksCbE24UGKpCUhv1fZDrYxofDA&s]
