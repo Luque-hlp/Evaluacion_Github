@@ -2,7 +2,7 @@
 
 # Descripciones:
     La comida italiana se basa en ingredientes frescos de alta calidad, como tomate, aceite de oliva, quesos (parmesano, mozzarella) y hierbas aromáticas, destacando por platos icónicos como pasta a la carbonara o boloñesa, pizza napolitana, risotto y gelatos. Es una gastronomía regional que valora la tradición, productos de temporada y la experiencia social al comer. 
-# Menu Completo:
+# Menu Completos:
     Pastas: Espaguetis a la carbonara (romana), lasaña a la boloñesa, gnocchi al gorgonzola, y pasta alla norma.[https://recetasdecocina.elmundo.es/wp-content/uploads/2025/01/espaguetis-a-la-napolitana-1024x683.jpg]
 
     Pizza: Pizza napolitana (Margarita), calzones.[https://www.sortirambnens.com/wp-content/uploads/2019/02/pizza-de-peperoni.jpg]
@@ -21,7 +21,7 @@
     Negroni: Mezcla clásica de ginebra, vermut rojo y Campari.
 
     Bellini: Mezcla de prosecco y puré de melocotón, originario de Venecia.
-    
+
     Crodino: Una opción popular de aperitivo sin alcohol. 
 # Recomendaciones:
     Para disfrutar al máximo la comida japonesa, se recomienda comer el sushi de un solo bocado, preferiblemente con la mano o con palillos, mojando ligeramente el pescado (no el arroz) en la salsa de soja. Utiliza el jengibre para limpiar el paladar entre piezas, no para comerlo encima. Considera probar tempura, ramen, yakitori y okonomiyaki más allá del sushi. 
