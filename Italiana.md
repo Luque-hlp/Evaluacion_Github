@@ -13,15 +13,15 @@
 
     Entrantes (Antipasti): Bruschetta, arancini (bolas de arroz), y ensalada caprese.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEdkVnNGFh542eSLIu5_5qiVc4QS3YwwpYlg&s]
 
-# Bebidas Italianas:      
-    Aperol Spritz: Cóctel naranja brillante hecho con Aperol, prosecco y agua con gas.
+# Bebida Italianas:      
+    Aperol Spritz: Cóctel naranja brillante hecho con Aperol, prosecco y agua con gas.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1PQ3uXNC-mB7aQlkvSctJ-dqAmI2Y18fMXw&s]
 
-    Campari: Licor amargo base para muchos cócteles, a menudo servido con soda.
+    Campari: Licor amargo base para muchos cócteles, a menudo servido con soda.[https://lacaretalicores.com/cdn/shop/products/39fee3d7745fb722faeb73d8e8d7333c.jpg?v=1676413030&width=1090]
 
-    Negroni: Mezcla clásica de ginebra, vermut rojo y Campari.
+    Negroni: Mezcla clásica de ginebra, vermut rojo y Campari.[https://ik.imagekit.io/cvygf2xse/beefeatergin/wp-content/uploads/2022/09/beefeater-blood-orange-hot-negroni-cocktail.jpg?tr=q-80,w-735]
 
-    Bellini: Mezcla de prosecco y puré de melocotón, originario de Venecia.
+    Bellini: Mezcla de prosecco y puré de melocotón, originario de Venecia.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6-8l3tQUjBlIid3wLxjh8R_LDt6fxALVIw&s]
 
-    Crodino: Una opción popular de aperitivo sin alcohol. 
+    Crodino: Una opción popular de aperitivo sin alcohol.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRE805XoxcmAw-4b9gbkzSFVaiwW8qT6zFmQ&s]
 # Recomendaciones:
-    Para disfrutar al máximo la comida japonesa, se recomienda comer el sushi de un solo bocado, preferiblemente con la mano o con palillos, mojando ligeramente el pescado (no el arroz) en la salsa de soja. Utiliza el jengibre para limpiar el paladar entre piezas, no para comerlo encima. Considera probar tempura, ramen, yakitori y okonomiyaki más allá del sushi. 
+    para disfrutar la comida italiana saludablemente, priorice porciones moderadas (75-100g de pasta), salsas a base de tomate en lugar de crema, y técnicas "al dente". Aumente la fibra optando por pasta integral, incorpore verduras y proteínas magras como pescado o pollo, y use aceite de oliva virgen extra. 
