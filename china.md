@@ -30,5 +30,5 @@ La comida china es extremadamente diversa, destacando ocho grandes tradiciones r
 
     Vino de Lichi o Gouqi Jiu: Vinos frutales o de bayas de goji, populares por sus sabores únicos. 
 
-# Recomendaciones :
+# Recomendaciones:
     Comer en la India, especialmente en la calle, requiere extremas precauciones sanitarias para evitar infecciones gastrointestinales severas, diarrea, fiebre tifoidea o hepatitis A. Las principales advertencias incluyen evitar el agua del grifo, hielo, frutas/verduras crudas y comida callejera expuesta a altas temperaturas y falta de higiene. Se recomienda comer en lugares concurridos y cocinados al momento. 
