@@ -3,7 +3,7 @@
 # Descripcions:
 La comida china es extremadamente diversa, destacando ocho grandes tradiciones regionales, siendo las más conocidas internacionalmente la cantonesa (suave, dim sum) y la de Sichuan (picante). Los platos principales incluyen arroz frito, tallarines (chow mein), pato laqueado, cerdos agridulce, dumplings (jiaozi) y verduras salteadas al wok. 
 
-# Menu Completo :
+# Menu Completo:
     Pato a la Pekinesa: Pato asado con piel crujiente, típico de Beijing.
 
     Dim Sum: Pequeños bocados al vapor o fritos (empanadillas, bollos).
