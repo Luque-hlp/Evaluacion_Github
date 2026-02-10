@@ -15,7 +15,7 @@
     Quiche Lorraine: Tarta salada a base de huevo, crema de leche y panceta.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0NrZVZyfKKP9rlYmyPRpAlArevRqJBLyHng&s]
 
 
-# Bebidas Francesa:      
+# Bebidas Francesas:      
     Vino y Champán: Fundamental en la cultura francesa, destacando los tintos de Borgoña y vinos de Provenza.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7Ia3EzpAZ7qBITi9A7yvFHaeGCZqQrg7xA&s]
 
     Coñac y Armañac: Brandis famosos, siendo el coñac conocido mundialmente.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUovxJ9c1on1dzSwJrgbp2zYKUWmQPefK1Q&s]
