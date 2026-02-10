@@ -26,5 +26,5 @@
 
     Carajillo: Café espresso mezclado con Licor 43, popular tras las comidas.[https://upload.wikimedia.org/wikipedia/commons/5/5c/Caf%C3%A9_Carajillo2.jpg]
 
-# Recomendaciones:
+# Recomendacion:
     Para disfrutar de la comida mexicana de manera saludable, elija preparaciones asadas, al vapor o a la parrilla en lugar de fritas, prefiera tortillas de maíz sobre las de harina, e incremente el consumo de frijoles, nopales y salsas frescas. Controle las porciones de queso, crema y guacamole, y evite los platillos fritos como chimichangas o nachos.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6NpIwVVmpB-jcK69X5velHtRFfJ0NF8M6Xw&s]
