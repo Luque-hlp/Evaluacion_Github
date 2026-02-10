@@ -1,6 +1,6 @@
 # Comida Extravagante
 
-# Descripcion:
+# Descripcions:
 La gastronomía de la India se distingue por el uso intenso de especias (curry, cúrcuma, comino), lentejas, arroz y yogur, con una fuerte tradición vegetariana, aunque también consume pollo y cordero. Los platos principales incluyen pollo tikka masala, biryani, samosas, paneer y pan naan, acompañados frecuentemente por lassi (bebida de yogur) o masala chai. 
 
 # Menu Completo:
