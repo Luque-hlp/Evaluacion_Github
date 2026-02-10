@@ -24,3 +24,5 @@
     Cerveza: Marcas líderes como Asahi, Kirin y Sapporo.[https://www.bodecall.com/blog/wp-content/uploads/2021/01/cerveza-asahi.jpg]
 
     Chu-hi: Mezcla de shochu, soda y zumo de frutas.[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTreX4P5BVtg6Z5KD5fMsRyezlNMXzoAyF_xw&s]
+# Recomendaciones:
+    Para disfrutar al máximo la comida japonesa, se recomienda comer el sushi de un solo bocado, preferiblemente con la mano o con palillos, mojando ligeramente el pescado (no el arroz) en la salsa de soja. Utiliza el jengibre para limpiar el paladar entre piezas, no para comerlo encima. Considera probar tempura, ramen, yakitori y okonomiyaki más allá del sushi. 
